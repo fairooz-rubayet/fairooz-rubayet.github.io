@@ -1,4 +1,4 @@
-/* Fairooz Rubayet — portfolio interactions (vanilla JS, no deps) */
+﻿/* Jayem Abu — portfolio interactions (vanilla JS, no deps) */
 (function () {
   "use strict";
   var reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -155,35 +155,5 @@
     window.addEventListener("scroll", function () {
       toTop.classList.toggle("show", window.scrollY > 600);
     }, { passive: true });
-  }
-
-  /* Contact form -> mailto compose (static site: no backend, no storage) */
-  var form = document.getElementById("contactForm");
-  var errorBox = document.getElementById("formError");
-  if (form) {
-    form.addEventListener("submit", function (e) {
-      e.preventDefault();
-      var name = document.getElementById("cf-name").value.trim();
-      var email = document.getElementById("cf-email").value.trim();
-      var message = document.getElementById("cf-message").value.trim();
-      var problems = [];
-      if (!name) { problems.push("please add your name"); }
-      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-        problems.push("please add a valid email address");
-      }
-      if (!message) { problems.push("please write a short message"); }
-      if (problems.length) {
-        errorBox.textContent = "Almost there — " + problems.join(", ") + ".";
-        errorBox.hidden = false;
-        return;
-      }
-      errorBox.hidden = true;
-      var subject = encodeURIComponent(
-        "Portfolio enquiry from " + name);
-      var body = encodeURIComponent(
-        message + "\n\n— " + name + " (" + email + ")");
-      window.location.href =
-        "mailto:ajmfairoozrubay@gmail.com?subject=" + subject + "&body=" + body;
-    });
   }
 })();

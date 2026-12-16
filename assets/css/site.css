@@ -1,4 +1,4 @@
-/* Fairooz Rubayet — portfolio (plain CSS, no framework) */
+﻿/* Jayem Abu — portfolio (plain CSS, neo-retro engineering theme) */
 :root {
   --bg: #070d1a;
   --surface: #0e1626;
@@ -402,3 +402,26 @@ a:hover { color: #5eead4; }
   .caret { animation: none; }
   .btn, .card, .contact-card, .to-top { transition: none; }
 }
+
+
+/* Status panel (hero side) */
+.status-panel {
+  margin-top: 1rem;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: rgba(14, 22, 38, .7);
+  padding: .9rem 1rem;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+  font-size: .82rem;
+}
+.status-row { display: flex; gap: .8rem; padding: .25rem 0; border-bottom: 1px dashed rgba(125,155,205,.12); }
+.status-row:last-child { border-bottom: 0; }
+.status-key { color: var(--muted); min-width: 56px; }
+.status-val { color: var(--text); }
+.status-ok { color: var(--accent); font-weight: 700; }
+.t-key { color: #7dd3fc; }
+.t-val { color: #e6edf3; }
+.t-ok { color: var(--accent); font-weight: 700; }
+.terminal-compact .terminal-body { margin: 0; }
+.about-panel { align-self: start; }
+@media (max-width: 700px) { .status-row { flex-wrap: wrap; gap: .2rem; } }
