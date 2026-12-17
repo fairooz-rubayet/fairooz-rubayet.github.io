@@ -36,10 +36,10 @@
         <span></span><span></span>
       </button>
       <nav class="main-nav" id="mainNav" aria-label="Primary">
+        <a href="#pillos">PillOS</a>
         <a href="#projects">Projects</a>
         <a href="#about">About</a>
         <a href="#capabilities">Capabilities</a>
-        <a href="#experience">Experience</a>
         <a href="#contact" class="nav-contact">Contact</a>
       </nav>
     </div>
@@ -64,8 +64,8 @@
             actually meet.
           </p>
           <div class="hero-actions reveal">
-            <a class="btn btn-primary" href="#projects">Explore Projects</a>
-            <a class="btn btn-secondary" href="#contact">Contact</a>
+            <a class="btn btn-primary" href="#pillos">Explore PillOS</a>
+            <a class="btn btn-secondary" href="#projects">All Projects</a>
           </div>
           <div class="hero-meta reveal" aria-label="Key details">
             <div class="meta-item">
@@ -146,7 +146,101 @@
           <span>C11</span>
         </div>
       </div>
-    </div>    <!-- PROJECTS GRID -->
+    </div>    <!-- PROJECTS -->
+    <section class="section section-projects" id="projects">
+      <div class="wrap">
+        <div class="section-head section-head-split">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span><span class="eyebrow-text">01 / Selected Projects</span></p>
+            <h2 class="section-title">Built to be<br><em>understood.</em></h2>
+          </div>
+          <p class="section-lead">
+            A selection of embedded, hardware, and software work. Each project is described by what it does,
+            what I built, and its actual implementation status.
+          </p>
+        </div>
+
+        <!-- Flagship: PillOS -->
+        <article class="project-flagship reveal" id="pillos">
+          <div class="project-flagship-media">
+            <div class="terminal-lab" id="pillos-terminal">
+              <div class="terminal-lab-bar">
+                <div class="terminal-lab-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                <div class="terminal-lab-title">PillOS Embedded Console</div>
+                <div class="terminal-lab-status">browser simulation</div>
+              </div>
+              <div class="terminal-screen" id="term-screen" aria-label="PillOS interactive terminal demo" tabindex="0">
+                <div id="term-output"></div>
+              </div>
+              <div class="terminal-input-row">
+                <label class="terminal-prompt-label" for="term-input">pill&gt; </label>
+                <input id="term-input" class="terminal-input" type="text" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="type a command, e.g. help" aria-label="PillOS terminal command input">
+              </div>
+              <div class="term-examples" aria-label="Example commands">
+                <span class="term-examples-label">Try:</span>
+                <button type="button" class="term-chip" data-cmd="help">help</button>
+                <button type="button" class="term-chip" data-cmd="tasks">tasks</button>
+                <button type="button" class="term-chip" data-cmd="calc (2+3)*4-10/3">calc (2+3)*4-10/3</button>
+                <button type="button" class="term-chip" data-cmd="led blink 200">led blink 200</button>
+                <button type="button" class="term-chip" data-cmd="uptime">uptime</button>
+                <button type="button" class="term-chip" data-cmd="info">info</button>
+                <button type="button" class="term-chip" data-cmd="clear">clear</button>
+              </div>
+              <div class="terminal-note">
+                <strong>Interactive browser simulation.</strong> This demo runs in your browser and mirrors real PillOS shell commands/output formats from the firmware source. It is not connected to physical hardware.
+              </div>
+            </div>
+          </div>
+
+          <div class="project-flagship-body">
+            <div class="project-meta-row">
+              <span class="project-index">001 / FLAGSHIP</span>
+              <span class="project-kind">Microcontroller Operating System</span>
+            </div>
+            <h3 class="project-title">PillOS</h3>
+            <p class="project-subtitle">PillOS // Microcontroller Operating System</p>
+            <p class="project-desc">
+              A lightweight preemptive operating system for microcontrollers, built from scratch in C11
+              and ported across six microcontroller families. I designed it to be small, readable, and
+              inspectable: no vendor HAL, no CMSIS, no heap-based kernel.
+            </p>
+            <div class="project-detail-grid">
+              <div class="detail-block">
+                <h4 class="detail-label">Verified features</h4>
+                <ul class="detail-list">
+                  <li>Preemptive round-robin scheduling (SysTick / PendSV / PSP)</li>
+                  <li>Context switching on Cortex-M and AVR (naked ISR)</li>
+                  <li>Interactive UART shell (line edit, history, tab completion)</li>
+                  <li>Device drivers: UART, I2C, GPIO, LED, optional SSD1306 OLED</li>
+                  <li>Static-memory architecture (no heap in kernel)</li>
+                  <li>Host-side tests for portable C modules (52 checks in base port)</li>
+                </ul>
+              </div>
+              <div class="detail-block">
+                <h4 class="detail-label">Supported targets (6)</h4>
+                <ul class="detail-list">
+                  <li><a class="text-link" href="https://github.com/jayemabu-spec/PillOS" target="_blank" rel="noopener noreferrer">STM32F103 (Cortex-M3)</a></li>
+                  <li><a class="text-link" href="https://github.com/jayemabu-spec/PillOS-STM32F4-Discovery" target="_blank" rel="noopener noreferrer">STM32F407 (Cortex-M4F)</a></li>
+                  <li><a class="text-link" href="https://github.com/jayemabu-spec/PillOS-Pico-RP2040" target="_blank" rel="noopener noreferrer">RP2040 (Cortex-M0+)</a></li>
+                  <li><a class="text-link" href="https://github.com/jayemabu-spec/PillOS-SAMD21-Zero" target="_blank" rel="noopener noreferrer">SAMD21 (Cortex-M0+)</a></li>
+                  <li><a class="text-link" href="https://github.com/jayemabu-spec/PillOS-nRF52840" target="_blank" rel="noopener noreferrer">nRF52840 (Cortex-M4F)</a></li>
+                  <li><a class="text-link" href="https://github.com/jayemabu-spec/PillOS-ATmega328P-Uno" target="_blank" rel="noopener noreferrer">ATmega328P (AVR 8-bit)</a></li>
+                </ul>
+              </div>
+            </div>
+            <div class="project-footer">
+              <div class="tag-row">
+                <span>C11</span><span>Bare-metal</span><span>ARM Cortex-M</span><span>AVR</span><span>Kernel</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/jayemabu-spec/PillOS" target="_blank" rel="noopener noreferrer" class="text-link">Main repo</a>
+                <a href="https://github.com/jayemabu-spec?tab=repositories&q=PillOS" target="_blank" rel="noopener noreferrer" class="text-link">All ports</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+    <!-- PROJECTS GRID -->
         <div class="projects-grid">
 
           <article class="project-card reveal">
