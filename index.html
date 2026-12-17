@@ -3,437 +3,538 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>A J M Fairooz Rubayet - Software &amp; Embedded Systems Engineer</title>
-  <meta name="description" content="Portfolio of A J M Fairooz Rubayet - software and embedded systems engineer building bare-metal firmware, tiny operating systems (PillOS) for STM32, RP2040, SAMD21, nRF52 and AVR, and reliable developer tooling.">
-  <meta name="keywords" content="Embedded Systems, Software Engineer, Firmware, STM32, RP2040, AVR, C, RTOS, PillOS, Fairooz Rubayet">
-  <meta property="og:title" content="A J M Fairooz Rubayet - Software &amp; Embedded Systems Engineer">
-  <meta property="og:description" content="Bare-metal firmware, tiny operating systems and developer tooling - from Cortex-M kernels to 8-bit AVR.">
+  <title>A J M Fairooz Rubayet - Computer Engineering Portfolio</title>
+  <meta name="description" content="Portfolio of A J M Fairooz Rubayet, Computer Engineering student in Vilnius. Embedded systems, firmware, custom PCB design, and software projects.">
+  <meta property="og:title" content="A J M Fairooz Rubayet - Computer Engineering Portfolio">
+  <meta property="og:description" content="Embedded systems, firmware, PCB design, and software projects by A J M Fairooz Rubayet.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://jayemabu-spec.github.io/">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/site.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
+  <div class="site-frame" aria-hidden="true">
+    <span class="frame-line frame-line-top"></span>
+    <span class="frame-line frame-line-bottom"></span>
+  </div>
+
   <header class="site-header" id="top">
-    <div class="container header-inner">
-      <a class="brand" href="#home" aria-label="Fairooz Rubayet - home">
-        <span class="brand-mark" aria-hidden="true">FR</span>
-        <span class="brand-name">Fairooz Rubayet</span>
+    <div class="wrap header-inner">
+      <a class="brand" href="#home" aria-label="Home">
+        <span class="brand-mark">FR</span>
+        <span class="brand-text">
+          <span class="brand-name">Fairooz Rubayet</span>
+          <span class="brand-tag">Engineering Log / 2026</span>
+        </span>
       </a>
-      <nav class="main-nav" id="mainNav" aria-label="Primary">
-        <ul>
-          <li><a href="#home" class="active">Home</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#skills">Skills</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#experience">Experience</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </nav>
-      <button class="nav-toggle" id="navToggle" type="button"
-              aria-label="Toggle navigation" aria-expanded="false"
-              aria-controls="mainNav">
-        <span></span><span></span><span></span>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span>
       </button>
+      <nav class="main-nav" id="mainNav" aria-label="Primary">
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#capabilities">Capabilities</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact" class="nav-contact">Contact</a>
+      </nav>
     </div>
   </header>
 
   <main id="main">
-    <!-- Hero -->
-    <section id="home" class="hero">
-      <canvas id="heroCanvas" class="hero-canvas" aria-hidden="true"></canvas>
-      <div class="container hero-grid">
-        <div class="hero-text">
-          <p class="eyebrow reveal">Software &amp; Embedded Systems Engineer</p>
-          <h1 class="reveal" style="--d:.08s">A J M<br><span class="gradient-text">Fairooz Rubayet</span></h1>
-                    <p class="hero-lead reveal" style="--d:.16s">
-            I build bare-metal firmware and tiny operating systems for
-            microcontrollers: preemptive kernels, device drivers and
-            developer tooling, and I also design custom PCBs, from schematic
-            and layout to enclosure-ready hardware.
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow reveal">
+            <span class="eyebrow-line"></span>
+            <span class="eyebrow-text">Computer Engineering / Vilnius, Lithuania</span>
           </p>
-          <div class="hero-chips reveal" style="--d:.24s" aria-label="Quick facts">
-            <span>Vilnius, Lithuania</span>
-            <span>BEng Computer Engineering · VILNIUS TECH</span>
-            <span>STM32 · RP2040 · SAMD21 · nRF52 · AVR</span>
-            <span>Custom PCB Design</span>
-          </div>
-          <div class="hero-cta reveal" style="--d:.32s">
-            <a class="btn btn-primary" href="#projects">View Projects</a>
-            <a class="btn btn-ghost" href="#contact">Contact Me</a>
-          </div>
-        </div>
-        <div class="hero-side reveal" style="--d:.2s">
-          <div class="hero-photo">
-            <img src="assets/img/fairooz-profile.jpg"
-                 alt="Portrait of A J M Fairooz Rubayet" width="500" height="500">
-          </div>
-          <div class="terminal" aria-label="Example PillOS shell session">
-            <div class="terminal-bar" aria-hidden="true">
-              <span class="dot dot-r"></span><span class="dot dot-y"></span><span class="dot dot-g"></span>
-              <span class="terminal-title">PillOS shell - hello from a Blue Pill</span>
-            </div>
-            <pre class="terminal-body"><code><span class="t-dim">[boot] PillOS 1.0.0 starting</span>
-<span class="t-dim">[boot] core clock: 72 MHz</span>
-<span class="t-dim">[boot] 4 tasks ready - starting scheduler</span>
-<span class="t-prompt">pill&gt;</span> calc (2+3)*4-10/3
-<span class="t-out">= 17  (0x00000011)</span>
-<span class="t-prompt">pill&gt;</span> led blink 200
-<span class="t-out">led blinking every 200 ms</span>
-<span class="t-prompt">pill&gt;</span> <span class="caret" aria-hidden="true"></span></code></pre>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Tech marquee -->
-    <div class="marquee" aria-hidden="true">
-      <div class="marquee-track">
-        <span>STM32F1 · STM32F4 · RP2040 · SAMD21 · nRF52840 · ATmega328P · C11 · Bare-metal · Preemptive Kernels · Device Drivers · Python Tooling · GitHub Pages ·</span>
-        <span>STM32F1 · STM32F4 · RP2040 · SAMD21 · nRF52840 · ATmega328P · C11 · Bare-metal · Preemptive Kernels · Device Drivers · Python Tooling · GitHub Pages ·</span>
-      </div>
-    </div>
-
-    <!-- Stats -->
-    <section class="stats-band" aria-label="Highlights">
-      <div class="container stats-grid">
-        <div class="stat reveal">
-          <span class="stat-num"><span data-count="6">0</span></span>
-          <span class="stat-label">Microcontroller OS ports shipped</span>
-        </div>
-        <div class="stat reveal" style="--d:.1s">
-          <span class="stat-num"><span data-count="5">0</span></span>
-          <span class="stat-label">Chip families: STM32 · RP2040 · SAMD · nRF · AVR</span>
-        </div>
-        <div class="stat reveal" style="--d:.2s">
-          <span class="stat-num">-<span data-count="25">0</span>%</span>
-          <span class="stat-label">Support response times via automation</span>
-        </div>
-        <div class="stat reveal" style="--d:.3s">
-          <span class="stat-num stat-badge">2024 Award</span>
-          <span class="stat-label">Top Performer (12 straight months) - CyberCare</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- About -->
-    <section id="about" class="section">
-      <div class="container">
-        <p class="eyebrow reveal">About</p>
-        <h2 class="reveal">Engineer first, tinkerer always</h2>
-        <div class="about-grid">
-          <div class="reveal">
-            <p>
-              I&rsquo;m a computer engineering student at Vilnius Gediminas
-              Technical University (VILNIUS TECH) focused on software and
-              embedded systems: bare-metal C, microcontroller peripherals,
-              and the kernels that switch between tasks thousands of times
-              per second.
-            </p>
-            <p>
-              My main project is <strong>PillOS</strong> - a tiny preemptive
-              operating system I designed from scratch and ported to six
-              microcontroller families (STM32F1/F4, RP2040, SAMD21, nRF52840
-              and ATmega328P) with no vendor SDKs, just GNU toolchains and
-              register-level code. I like systems that are small,
-              inspectable and honest about their limits: every port ships
-              with verified builds, host-side tests and release binaries.
-            </p>
-            <p>
-              I also design <strong>custom PCBs</strong>, from schematic capture and
-              layout in KiCad to assembled, enclosure-ready hardware. Recent board
-              work includes an ESP32-based poultry farm heater controller and a solar
-              battery management system.
-            </p>
-            <p>
-              I worked in technical support engineering at CyberCare
-              (Sep 2024 - Apr 2026) for Surfshark, NordVPN and Incogni, debugging VPN,
-              encryption and networking issues for users worldwide, and
-              automating the tooling around it. I was a Top Performer for 12
-              consecutive months before leaving in April 2026. That support
-              background makes me unusually stubborn about reproducibility, clear
-              logs and systems that fail loudly instead of silently.
-            </p>
-            <ul class="about-points">
-              <li>6 bare-metal OS ports shipped with verified builds &amp; releases</li>
-              <li>Host-tested embedded C cores (unit tests on the PC, not just on-target)</li>
-              <li>End-to-end ownership: datasheet â†’ driver â†’ kernel â†’ shell â†’ release notes</li>
-            </ul>
-          </div>
-          <figure class="about-photo reveal" style="--d:.15s">
-            <img src="assets/img/fairooz-square.jpg"
-                 alt="A J M Fairooz Rubayet" width="640" height="960" loading="lazy">
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <!-- Skills -->
-    <section id="skills" class="section section-alt">
-      <div class="container">
-        <p class="eyebrow reveal">Skills</p>
-        <h2 class="reveal">What I work with</h2>
-        <div class="card-grid">
-          <article class="card reveal">
-            <h3>Embedded C / C++</h3>
-            <p>Bare-metal drivers for UART, I2C, SPI, GPIO and timers -
-               register-level programming, interrupt-driven design.</p>
-            <p class="tags"><span>UART</span><span>I2C</span><span>SPI</span><span>DMA</span></p>
-          </article>
-          <article class="card reveal" style="--d:.08s">
-            <h3>Operating Systems</h3>
-            <p>Preemptive round-robin schedulers, context switching on
-               Cortex-M (PendSV/SysTick, PSP) and AVR (naked ISR),
-               static-memory design and stack-usage analysis.</p>
-            <p class="tags"><span>Cortex-M0+/M3/M4</span><span>AVR</span><span>RTOS kernels</span></p>
-          </article>
-          <article class="card reveal" style="--d:.16s">
-            <h3>Microcontrollers</h3>
-            <p>STM32F1/F4, RP2040, SAMD21, nRF52840, ATmega328P.
-               Clock trees, startup code, linker scripts, bootloaders
-               (including RP2040 boot2 checksumming).</p>
-            <p class="tags"><span>STM32</span><span>RP2040</span><span>SAMD21</span><span>nRF52</span><span>AVR</span></p>
-          </article>
-          <article class="card reveal">
-            <h3>Software &amp; Tooling</h3>
-            <p>Python build/flash automation, GNU Arm/AVR toolchains,
-               Git &amp; GitHub workflows, HTML/CSS/JS, Windows/Linux
-               development environments.</p>
-            <p class="tags"><span>Python</span><span>Git</span><span>Make/CMake</span><span>HTML/CSS/JS</span></p>
-          </article>
-          <article class="card reveal" style="--d:.08s">
-            <h3>Testing &amp; Debugging</h3>
-            <p>Host-side unit tests for portable C cores, serial-console
-               debugging, cross-compilation with `-Wall -Wextra -Werror`
-               discipline, disassembly-level verification.</p>
-            <p class="tags"><span>Unit tests</span><span>objdump</span><span>datasheets</span></p>
-          </article>
-          <article class="card reveal" style="--d:.16s">
-            <h3>Custom PCB Design</h3>
-            <p>Schematic capture, PCB layout, and board bring-up in KiCad.
-               Design for manufacturability, enclosure fit, and real-world
-               embedded use, from prototype boards to assembled hardware.</p>
-            <p class="tags"><span>KiCad</span><span>PCB Layout</span><span>Schematic</span><span>Hardware</span></p>
-          </article>
-          <article class="card reveal">
-            <h3>Technical Support Engineering</h3>
-            <p>VPN &amp; encryption troubleshooting (Surfshark, NordVPN,
-               Incogni), Zendesk + Slack automation, turning user reports
-               into reproducible, ranked bugs.</p>
-            <p class="tags"><span>VPN</span><span>Zendesk</span><span>Automation</span><span>CSAT</span></p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Projects -->
-    <section id="projects" class="section">
-      <div class="container">
-        <p class="eyebrow reveal">Projects</p>
-        <h2 class="reveal">Selected work</h2>
-
-        <article class="project-featured reveal">
-          <div class="project-head">
-            <h3>PillOS - a tiny operating system for microcontrollers</h3>
-            <span class="project-tag">Featured · 2026</span>
-          </div>
-          <p>
-            A preemptive, round-robin microkernel with an interactive
-            shell - designed once, then ported to six chip families with
-            no vendor SDKs. Each port is self-contained (its own clock,
-            UART, GPIO and startup code), compile-verified with
-            `-Werror`, and released with prebuilt binaries:
-            drag-and-drop UF2 on Pico, DFU/ST-Link on STM32, SWD on
-            SAMD21/nRF, ICSP on Uno.
+          <h1 class="hero-title reveal">
+            <span class="hero-name">A J M</span>
+            <span class="hero-name hero-name-accent">Fairooz Rubayet.</span>
+          </h1>
+          <p class="hero-lead reveal">
+            I build embedded systems from the bare metal up: firmware, small operating systems,
+            device drivers, and custom PCBs. I like understanding how hardware and software
+            actually meet.
           </p>
-          <ul class="project-links">
-            <li><a href="https://github.com/jayemabu-spec/PillOS">STM32 Blue Pill (F103)</a></li>
-            <li><a href="https://github.com/jayemabu-spec/PillOS-STM32F4-Discovery">STM32F4-Discovery</a></li>
-            <li><a href="https://github.com/jayemabu-spec/PillOS-Pico-RP2040">Raspberry Pi Pico (RP2040)</a></li>
-            <li><a href="https://github.com/jayemabu-spec/PillOS-SAMD21-Zero">SAMD21 (Zero / XIAO)</a></li>
-            <li><a href="https://github.com/jayemabu-spec/PillOS-nRF52840">nRF52840 (DK / XIAO BLE)</a></li>
-            <li><a href="https://github.com/jayemabu-spec/PillOS-ATmega328P-Uno">ATmega328P (Uno)</a></li>
-          </ul>
-          <p class="tags"><span>C11</span><span>Cortex-M0+/M3/M4</span><span>AVR</span><span>bare-metal</span><span>device drivers</span></p>
-        </article>
-
-        <div class="card-grid cols-2">
-          <article class="card project-card reveal">
-            <h3>Support Automation Engineering</h3>
-            <p>
-              At CyberCare I built Zendesk + Slack workflow automations
-              for high-volume VPN support (Surfshark, NordVPN, Incogni):
-              ticket routing, notifications and triage that cut response
-              times by ~25% - and a 2024 Highest Social Mention award
-              along the way. Software that makes support faster <em>and</em>
-              kinder.
-            </p>
-            <p class="tags"><span>Zendesk</span><span>Slack</span><span>Workflow automation</span><span>VPN</span></p>
-          </article>
-
-          <article class="card project-card reveal" style="--d:.1s">
-            <h3>ESP32 Poultry Farm Heater Controller (Custom PCB)</h3>
-            <p>
-              Custom-designed ESP32-based controller PCB for a poultry farm heater system.
-              Designed in KiCad from schematic to board layout, with an enclosure-ready
-              assembled build for real-world deployment.
-            </p>
-            <div class="project-gallery">
-              <img src="assets/img/projects/poultry-heater-top.png" alt="ESP32 poultry farm heater controller PCB top view" loading="lazy">
-              <img src="assets/img/projects/poultry-heater-front.png" alt="ESP32 poultry farm heater controller PCB front view" loading="lazy">
+          <div class="hero-actions reveal">
+            <a class="btn btn-primary" href="#projects">Explore Projects</a>
+            <a class="btn btn-secondary" href="#contact">Contact</a>
+          </div>
+          <div class="hero-meta reveal" aria-label="Key details">
+            <div class="meta-item">
+              <span class="meta-label">Focus</span>
+              <span class="meta-value">Embedded Systems / Firmware / PCB Design</span>
             </div>
-            <p class="tags"><span>ESP32</span><span>KiCad</span><span>Custom PCB</span><span>Embedded</span></p>
-          </article>
-
-          <article class="card project-card reveal">
-            <h3>Solar Battery Management System (Custom PCB)</h3>
-            <p>
-              Solar battery management PCB design with charging/regulation and battery
-              monitoring circuitry. Includes KiCad board design, 3D board views, and
-              schematic/board previews.
-            </p>
-            <div class="project-gallery">
-              <img src="assets/img/projects/solar-top-angle.png" alt="Solar battery management PCB 3D top view" loading="lazy">
-              <img src="assets/img/projects/solar-left-angle.png" alt="Solar battery management PCB 3D left view" loading="lazy">
-              <img src="assets/img/projects/solar-board-top.png" alt="Solar battery management PCB top layout" loading="lazy">
+            <div class="meta-item">
+              <span class="meta-label">Education</span>
+              <span class="meta-value">BEng Computer Engineering, VILNIUS TECH</span>
             </div>
-            <p class="tags"><span>Solar</span><span>Battery Management</span><span>KiCad</span><span>PCB</span></p>
-          </article>
-
-          <article class="card project-card reveal" style="--d:.1s">
-            <h3>This portfolio website</h3>
-            <p>
-              Hand-built with plain HTML, CSS and JavaScript - no
-              frameworks, no build step - and deployed with GitHub Pages.
-              Rebuilt from a template-heavy lab page into a lean,
-              accessible single-page site with zero dead links.
-            </p>
-            <p class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>GitHub Pages</span></p>
-            <p><a href="https://github.com/jayemabu-spec/jayemabu-spec.github.io">Source on GitHub â†’</a></p>
-          </article>
+            <div class="meta-item">
+              <span class="meta-label">Based in</span>
+              <span class="meta-value">Vilnius, Lithuania</span>
+            </div>
+          </div>
         </div>
+
+        <div class="hero-visual reveal">
+          <div class="portrait-frame">
+            <div class="portrait-topbar">
+              <span class="portrait-topbar-left">FIG. 01 / PROFILE</span>
+              <span class="portrait-topbar-right">ACTIVE</span>
+            </div>
+            <div class="portrait-image-wrap">
+              <img src="assets/img/fairooz-profile.jpg" alt="Portrait of A J M Fairooz Rubayet" class="portrait-image" width="720" height="900">
+              <div class="portrait-overlay" aria-hidden="true">
+                <svg viewBox="0 0 400 500" preserveAspectRatio="none" class="portrait-schematic">
+                  <line x1="20" y1="30" x2="120" y2="30" />
+                  <line x1="120" y1="30" x2="120" y2="80" />
+                  <circle cx="120" cy="84" r="4" />
+                  <line x1="380" y1="420" x2="280" y2="420" />
+                  <line x1="280" y1="420" x2="280" y2="470" />
+                  <circle cx="280" cy="474" r="4" />
+                  <rect x="330" y="40" width="50" height="30" rx="1" />
+                  <text x="355" y="59" text-anchor="middle">MCU</text>
+                </svg>
+              </div>
+            </div>
+            <div class="portrait-caption">
+              <span>A J M FAIROOZ RUBAYET</span>
+              <span class="caption-dim">54.6872° N / 25.2797° E</span>
+            </div>
+          </div>
+          <div class="status-card">
+            <div class="status-row">
+              <span class="status-key">Discipline</span>
+              <span class="status-val">Computer Engineering</span>
+            </div>
+            <div class="status-row">
+              <span class="status-key">Core work</span>
+              <span class="status-val">Firmware, kernels, PCB design</span>
+            </div>
+            <div class="status-row">
+              <span class="status-key">Current log</span>
+              <span class="status-val"><span class="status-dot"></span>Building & documenting</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-scroll" aria-hidden="true">
+        <span class="scroll-line"></span>
+        <span class="scroll-text">Scroll</span>
       </div>
     </section>
 
-    <!-- Experience -->
-    <section id="experience" class="section section-alt">
-      <div class="container">
-        <p class="eyebrow reveal">Experience</p>
-        <h2 class="reveal">Experience &amp; education</h2>
-
-        <div class="timeline">
-          <article class="timeline-item reveal">
-            <h3>Customer Success Manager - CyberCare</h3>
-            <p class="timeline-meta">Vilnius, Lithuania · Sep 2024 - Apr 2026</p>
-            <ul>
-              <li>Technical support for Surfshark, NordVPN and Incogni users worldwide: VPN, encryption and endpoint-security troubleshooting across platforms.</li>
-              <li>Automated Zendesk + Slack workflows, cutting response times by ~25%.</li>
-              <li>2024 Highest Social Mention Award for brand engagement; mentor new hires.</li>
-              <li>Top Performer for 12 consecutive months until leaving in April 2026.</li>
-            </ul>
-          </article>
-
-          <article class="timeline-item reveal" style="--d:.1s">
-            <h3>Media &amp; Marketing Manager - Frenzy Media Corporation</h3>
-            <p class="timeline-meta">Dhaka, Bangladesh · Feb 2022 - Dec 2023</p>
-            <ul>
-              <li>Led campaigns reaching 1,500+ organic users in 3 months.</li>
-              <li>Coordinated cross-functional branding and customer-engagement work.</li>
-            </ul>
-          </article>
-
-          <article class="timeline-item reveal" style="--d:.2s">
-            <h3>BEng, Computer Engineering - Vilnius Gediminas Technical University (VILNIUS TECH)</h3>
-            <p class="timeline-meta">Vilnius, Lithuania · 2023 - Present</p>
-            <ul>
-              <li>Focus: embedded systems and software engineering.</li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Contact -->
-    <section id="contact" class="section">
-      <div class="container">
-        <p class="eyebrow reveal">Contact</p>
-        <h2 class="reveal">Let&rsquo;s build something reliable</h2>
-        <p class="section-lead reveal">
-          Firmware bug you can&rsquo;t reproduce, a board that won&rsquo;t boot,
-          or a product that needs an engineer who reads datasheets -
-          my inbox is open.
+    <!-- INTRO STRIP -->
+    <div class="intro-strip">
+      <div class="wrap intro-strip-inner">
+        <p class="intro-strip-text">
+          <span class="strip-label">Engineering notebook</span>
+          A portfolio of real builds: bare-metal OS ports, custom PCBs, and tools that solve practical problems.
         </p>
+        <div class="intro-strip-marks" aria-hidden="true">
+          <span>STM32</span>
+          <span>RP2040</span>
+          <span>AVR</span>
+          <span>KiCad</span>
+          <span>C11</span>
+        </div>
+      </div>
+    </div>    <!-- PROJECTS GRID -->
+        <div class="projects-grid">
 
-        <div class="contact-cards">
-          <a class="contact-card reveal" href="mailto:ajmfairoozrubay@gmail.com">
-            <span class="contact-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
-            </span>
-            <span class="contact-label">Email</span>
-            <span class="contact-value">ajmfairoozrubay@gmail.com</span>
-          </a>
-          <a class="contact-card reveal" style="--d:.08s" href="https://www.linkedin.com/in/a-j-m-fairooz-rubayet/" target="_blank" rel="noopener noreferrer">
-            <span class="contact-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.22 8.1h4.56V23H.22zM8.34 8.1h4.37v2.04h.06c.61-1.15 2.1-2.37 4.32-2.37 4.62 0 5.47 3.04 5.47 7v8.23h-4.55v-7.3c0-1.74-.03-3.98-2.43-3.98-2.43 0-2.8 1.9-2.8 3.86V23H8.34z"/></svg>
-            </span>
-            <span class="contact-label">LinkedIn</span>
-            <span class="contact-value">linkedin.com/in/a-j-m-fairooz-rubayet</span>
-          </a>
-          <a class="contact-card reveal" style="--d:.16s" href="https://github.com/jayemabu-spec" target="_blank" rel="noopener noreferrer">
-            <span class="contact-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>
-            </span>
-            <span class="contact-label">GitHub</span>
-            <span class="contact-value">github.com/jayemabu-spec</span>
-          </a>
-          <a class="contact-card reveal" style="--d:.24s" href="https://github.com/jayemabu-spec/PillOS" target="_blank" rel="noopener noreferrer">
-            <span class="contact-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M12 15h5"/></svg>
-            </span>
-            <span class="contact-label">PillOS on GitHub</span>
-            <span class="contact-value">github.com/jayemabu-spec/PillOS</span>
-          </a>
+          <article class="project-card reveal">
+            <div class="project-card-media">
+              <div class="project-card-media-bar">
+                <span>002 / Hardware</span>
+                <span class="dim">ESP32 / KiCad</span>
+              </div>
+              <div class="project-image-pair">
+                <img src="assets/img/projects/poultry-heater-top.png" alt="ESP32 poultry farm heater controller PCB, top view" loading="lazy">
+                <img src="assets/img/projects/poultry-heater-front.png" alt="ESP32 poultry farm heater controller PCB, front view" loading="lazy">
+              </div>
+            </div>
+            <div class="project-card-body">
+              <div class="project-meta-row">
+                <span class="project-index">002</span>
+                <span class="project-kind">Custom PCB / Embedded Control</span>
+              </div>
+              <h3 class="project-title project-title-sm">ESP32 Poultry Farm Heater Controller</h3>
+              <p class="project-desc">
+                A custom ESP32-based controller board designed for a poultry farm heater system.
+                I handled the schematic and PCB layout in KiCad and produced an enclosure-ready assembled build.
+              </p>
+              <div class="detail-block">
+                <h4 class="detail-label">Built / verified</h4>
+                <ul class="detail-list">
+                  <li>Custom schematic and PCB layout (KiCad)</li>
+                  <li>ESP32-based control board</li>
+                  <li>Enclosure-ready assembled hardware</li>
+                </ul>
+              </div>
+              <div class="project-footer">
+                <div class="tag-row">
+                  <span>ESP32</span><span>KiCad</span><span>PCB</span><span>Embedded</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-card-media">
+              <div class="project-card-media-bar">
+                <span>003 / Hardware</span>
+                <span class="dim">Solar / BMS</span>
+              </div>
+              <div class="project-image-pair">
+                <img src="assets/img/projects/solar-top-angle.png" alt="Solar battery management PCB 3D top view" loading="lazy">
+                <img src="assets/img/projects/solar-board-top.png" alt="Solar battery management PCB top layout" loading="lazy">
+              </div>
+            </div>
+            <div class="project-card-body">
+              <div class="project-meta-row">
+                <span class="project-index">003</span>
+                <span class="project-kind">Custom PCB / Power</span>
+              </div>
+              <h3 class="project-title project-title-sm">Solar Battery Management System</h3>
+              <p class="project-desc">
+                A solar battery management PCB designed in KiCad, covering power input conditioning,
+                battery monitoring, and charging/regulation circuitry as documented in the project design files.
+              </p>
+              <div class="detail-block">
+                <h4 class="detail-label">Built / verified</h4>
+                <ul class="detail-list">
+                  <li>KiCad schematic and 4-layer PCB layout</li>
+                  <li>Solar input conditioning and protection components</li>
+                  <li>Battery monitoring/comparator circuitry (LM339, TLV431)</li>
+                  <li>3D board renders and schematic previews</li>
+                </ul>
+              </div>
+              <div class="project-footer">
+                <div class="tag-row">
+                  <span>KiCad</span><span>PCB</span><span>Solar</span><span>Power</span>
+                </div>
+                <div class="project-links">
+                  <span class="text-link dim-link">Private repo / design artifacts shown</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
         </div>
 
-        <form id="contactForm" class="contact-form reveal" novalidate>
-          <div class="form-row">
-            <div class="form-field">
-              <label for="cf-name">Your name *</label>
-              <input type="text" id="cf-name" name="name" required autocomplete="name">
+        <!-- Supporting projects -->
+        <div class="projects-support">
+          <article class="support-card reveal">
+            <div class="support-card-top">
+              <span class="project-index">004</span>
+              <span class="project-kind">Software / Automation</span>
             </div>
-            <div class="form-field">
-              <label for="cf-email">Your email *</label>
-              <input type="email" id="cf-email" name="email" required autocomplete="email">
+            <h3 class="support-title">Support Automation Engineering</h3>
+            <p class="project-desc">
+              At CyberCare (Surfshark, NordVPN, Incogni), I built Zendesk and Slack workflow automations
+              for high-volume technical support: routing, notifications, and triage. The work focused on
+              making support faster and more consistent for real users.
+            </p>
+            <div class="tag-row">
+              <span>Zendesk</span><span>Slack</span><span>Automation</span><span>Workflow</span>
+            </div>
+          </article>
+
+          <article class="support-card reveal">
+            <div class="support-card-top">
+              <span class="project-index">005</span>
+              <span class="project-kind">Software / Systems</span>
+            </div>
+            <h3 class="support-title">Other Engineering Work</h3>
+            <p class="project-desc">
+              Public repositories also include MiniKernel (educational x86 OS), NetScope (offline PCAP analyzer),
+              CircuitLab-Edu (3D electronics lab / MNA simulation), Prompt2PCB (prompt-to-PCB pipeline),
+              and algorithm implementations (Reed-Solomon, Viterbi, LZ77/Huffman, A*, DBSCAN, Myers diff).
+            </p>
+            <div class="project-links" style="margin-top:auto; padding-top:1rem;">
+              <a href="https://github.com/jayemabu-spec?tab=repositories" target="_blank" rel="noopener noreferrer" class="text-link">View all repositories</a>
+            </div>
+          </article>
+
+          <article class="support-card reveal">
+            <div class="support-card-top">
+              <span class="project-index">006</span>
+              <span class="project-kind">Web / This Site</span>
+            </div>
+            <h3 class="support-title">This Portfolio</h3>
+            <p class="project-desc">
+              Hand-built with plain HTML, CSS, and JavaScript. No framework, no build step, no fake telemetry.
+              Designed to present real engineering work clearly and load fast.
+            </p>
+            <div class="project-links" style="margin-top:auto; padding-top:1rem;">
+              <a href="https://github.com/jayemabu-spec/jayemabu-spec.github.io" target="_blank" rel="noopener noreferrer" class="text-link">Source on GitHub</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- ABOUT -->
+    <section class="section section-about" id="about">
+      <div class="wrap about-grid">
+        <div class="about-media reveal">
+          <div class="photo-stack">
+            <div class="photo-stack-main">
+              <div class="schematic-panel-bar">
+                <span>FIG. 02 / WORKSPACE</span>
+                <span class="dim">Vilnius</span>
+              </div>
+              <img src="assets/img/fairooz-square.jpg" alt="A J M Fairooz Rubayet" loading="lazy">
+            </div>
+            <div class="photo-note">
+              <p class="photo-note-label">Current focus</p>
+              <p class="photo-note-text">Making small systems understandable: from register-level code to PCB traces.</p>
             </div>
           </div>
-          <div class="form-field">
-            <label for="cf-message">Message *</label>
-            <textarea id="cf-message" name="message" rows="5" required
-                      placeholder="What are you building?"></textarea>
+        </div>
+
+        <div class="about-copy reveal">
+          <p class="eyebrow"><span class="eyebrow-line"></span><span class="eyebrow-text">02 / About</span></p>
+          <h2 class="section-title">Close to the<br><em>metal.</em></h2>
+          <div class="prose">
+            <p>
+              I'm A J M Fairooz Rubayet, a Computer Engineering student at VILNIUS TECH in Vilnius.
+              I'm most interested in the place where software meets hardware: microcontrollers,
+              firmware, board bring-up, and the small decisions that make a system reliable.
+            </p>
+            <p>
+              I enjoy bare-metal programming because it forces you to understand what's really happening:
+              clocks, interrupts, memory layout, registers, and the electrical behavior behind the code.
+              That same curiosity carries into PCB design, where I can take an idea from schematic to a real board.
+            </p>
+            <p>
+              My main public project is PillOS, a small preemptive operating system I wrote and ported
+              across six microcontroller families. Alongside firmware, I design custom PCBs and build
+              software tools when they help me test, inspect, or explain a system better.
+            </p>
           </div>
-          <p class="form-note">Submitting opens your email client with the message pre-filled - nothing is stored on this site.</p>
-          <p class="form-error" id="formError" role="alert" hidden></p>
-          <button type="submit" class="btn btn-primary">Send via Email</button>
-        </form>
+
+          <div class="interest-list">
+            <div class="interest-item">
+              <span class="interest-num">A</span>
+              <div>
+                <h3>Bare-metal & firmware</h3>
+                <p>Register-level C, startup code, interrupts, device drivers, and debugging.</p>
+              </div>
+            </div>
+            <div class="interest-item">
+              <span class="interest-num">B</span>
+              <div>
+                <h3>OS & architecture</h3>
+                <p>Scheduling, context switching, memory layout, and microcontroller internals.</p>
+              </div>
+            </div>
+            <div class="interest-item">
+              <span class="interest-num">C</span>
+              <div>
+                <h3>Electronics & PCB</h3>
+                <p>Schematic capture, PCB layout, board bring-up, and practical hardware design.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CAPABILITIES -->
+    <section class="section section-capabilities" id="capabilities">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow"><span class="eyebrow-line"></span><span class="eyebrow-text">03 / Capabilities</span></p>
+          <h2 class="section-title">Technical<br><em>capabilities.</em></h2>
+          <p class="section-lead">Grouped by the kind of engineering work I actually do. No inflated percentages.</p>
+        </div>
+
+        <div class="cap-grid reveal">
+          <div class="cap-group">
+            <div class="cap-group-head">
+              <span class="cap-num">01</span>
+              <h3>Embedded Systems</h3>
+            </div>
+            <ul class="cap-list">
+              <li>C11 / Embedded C</li>
+              <li>Bare-metal programming</li>
+              <li>Device drivers (UART, I2C, GPIO, timers)</li>
+              <li>Interrupt-driven design</li>
+              <li>Microcontroller bring-up</li>
+            </ul>
+          </div>
+
+          <div class="cap-group">
+            <div class="cap-group-head">
+              <span class="cap-num">02</span>
+              <h3>Operating Systems</h3>
+            </div>
+            <ul class="cap-list">
+              <li>Preemptive round-robin scheduling</li>
+              <li>Context switching (Cortex-M / AVR)</li>
+              <li>Static memory & stack analysis</li>
+              <li>Kernel / shell fundamentals</li>
+              <li>x86 OS fundamentals (MiniKernel)</li>
+            </ul>
+          </div>
+
+          <div class="cap-group">
+            <div class="cap-group-head">
+              <span class="cap-num">03</span>
+              <h3>Hardware & PCB</h3>
+            </div>
+            <ul class="cap-list">
+              <li>KiCad schematic capture</li>
+              <li>PCB layout</li>
+              <li>Custom board design</li>
+              <li>Enclosure-ready hardware builds</li>
+              <li>Board-level debugging mindset</li>
+            </ul>
+          </div>
+
+          <div class="cap-group">
+            <div class="cap-group-head">
+              <span class="cap-num">04</span>
+              <h3>Software & Tooling</h3>
+            </div>
+            <ul class="cap-list">
+              <li>Python</li>
+              <li>GNU Arm / AVR toolchains</li>
+              <li>Git / GitHub workflows</li>
+              <li>Make / CMake</li>
+              <li>Host-side testing & automation</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section section-experience" id="experience">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow"><span class="eyebrow-line"></span><span class="eyebrow-text">04 / Experience & Education</span></p>
+          <h2 class="section-title">Background.</h2>
+        </div>
+
+        <div class="timeline reveal">
+          <article class="timeline-item">
+            <div class="timeline-left">
+              <span class="timeline-date">Sep 2024 - Apr 2026</span>
+              <span class="timeline-place">Vilnius, Lithuania</span>
+            </div>
+            <div class="timeline-right">
+              <p class="timeline-type">Work</p>
+              <h3 class="timeline-title">Customer Success Manager <span class="timeline-org">/ CyberCare</span></h3>
+              <p class="timeline-desc">
+                Technical support for Surfshark, NordVPN, and Incogni users worldwide. Troubleshot VPN,
+                encryption, and endpoint-security issues across platforms.
+              </p>
+              <ul class="timeline-points">
+                <li>Built Zendesk and Slack workflow automations for routing, notifications, and triage.</li>
+                <li>Top Performer for 12 consecutive months (until April 2026).</li>
+                <li>2024 Highest Social Mention Award for brand engagement; mentored new hires.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-left">
+              <span class="timeline-date">2023 - Present</span>
+              <span class="timeline-place">Vilnius, Lithuania</span>
+            </div>
+            <div class="timeline-right">
+              <p class="timeline-type">Education</p>
+              <h3 class="timeline-title">BEng Computer Engineering <span class="timeline-org">/ VILNIUS TECH</span></h3>
+              <p class="timeline-desc">
+                Vilnius Gediminas Technical University. Focus on embedded systems, electronics, and software engineering.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-left">
+              <span class="timeline-date">Feb 2022 - Dec 2023</span>
+              <span class="timeline-place">Dhaka, Bangladesh</span>
+            </div>
+            <div class="timeline-right">
+              <p class="timeline-type">Work</p>
+              <h3 class="timeline-title">Media & Marketing Manager <span class="timeline-org">/ Frenzy Media Corporation</span></h3>
+              <p class="timeline-desc">
+                Led campaigns reaching 1,500+ organic users in 3 months and coordinated cross-functional branding work.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section section-contact" id="contact">
+      <div class="wrap contact-grid">
+        <div class="contact-copy reveal">
+          <p class="eyebrow"><span class="eyebrow-line"></span><span class="eyebrow-text">05 / Contact</span></p>
+          <h2 class="section-title">Let's build<br><em>something real.</em></h2>
+          <p class="section-lead">
+            If you have a firmware bug, a board that needs bring-up, or an embedded idea worth building,
+            I'm happy to talk.
+          </p>
+          <div class="contact-links">
+            <a class="contact-link" href="mailto:ajmfairoozrubay@gmail.com">
+              <span class="contact-link-label">Email</span>
+              <span class="contact-link-value">ajmfairoozrubay@gmail.com</span>
+            </a>
+            <a class="contact-link" href="https://github.com/jayemabu-spec" target="_blank" rel="noopener noreferrer">
+              <span class="contact-link-label">GitHub</span>
+              <span class="contact-link-value">github.com/jayemabu-spec</span>
+            </a>
+            <a class="contact-link" href="https://www.linkedin.com/in/a-j-m-fairooz-rubayet/" target="_blank" rel="noopener noreferrer">
+              <span class="contact-link-label">LinkedIn</span>
+              <span class="contact-link-value">/in/a-j-m-fairooz-rubayet</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-panel reveal">
+          <div class="note-panel">
+            <div class="note-panel-bar">
+              <span>Field note</span>
+              <span class="dim">open</span>
+            </div>
+            <div class="note-panel-body">
+              <p class="note-big">Available for embedded / firmware / hardware-oriented opportunities.</p>
+              <div class="note-rows">
+                <div class="note-row"><span class="note-key">Location</span><span class="note-val">Vilnius, Lithuania</span></div>
+                <div class="note-row"><span class="note-key">Focus</span><span class="note-val">Embedded systems, firmware, PCB design</span></div>
+                <div class="note-row"><span class="note-key">Preferred contact</span><span class="note-val">Email or LinkedIn</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <p>© <span id="year">2026</span> A J M Fairooz Rubayet · Vilnius, Lithuania</p>
-      <p class="footer-note">
-        Built with plain HTML/CSS/JS ·
-        <a href="https://github.com/jayemabu-spec/jayemabu-spec.github.io" target="_blank" rel="noopener noreferrer">source on GitHub</a>
+    <div class="wrap footer-inner">
+      <p class="footer-left">
+        <span class="footer-name">A J M Fairooz Rubayet</span>
+        <span class="footer-copy">© <span id="year">2026</span></span>
+      </p>
+      <p class="footer-right">
+        <span>Built with plain HTML, CSS, JS</span>
+        <a href="https://github.com/jayemabu-spec/jayemabu-spec.github.io" target="_blank" rel="noopener noreferrer">Source</a>
       </p>
     </div>
   </footer>
 
-  <a href="#home" class="to-top" id="toTop" aria-label="Back to top">â†‘</a>
-
   <script src="assets/js/site.js"></script>
 </body>
 </html>
-
