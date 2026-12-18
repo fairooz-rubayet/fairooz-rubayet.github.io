@@ -1,0 +1,28 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="PillOS logo">
+  <defs>
+    <style>
+      .bg{fill:#0a0a0a}
+      .red{fill:#d82020}
+      .dark{fill:#141414}
+      .line{stroke:#0a0a0a;stroke-width:10;stroke-linecap:round;stroke-linejoin:round;fill:none}
+      .trace{stroke:#f2ede6;stroke-width:6;stroke-linecap:round;stroke-linejoin:round;fill:none}
+    </style>
+  </defs>
+  <rect class="bg" width="512" height="512" rx="96"/>
+  <!-- capsule body -->
+  <g transform="translate(256 230) rotate(-28)">
+    <rect class="red" x="-170" y="-86" width="340" height="172" rx="86"/>
+    <!-- split -->
+    <line class="line" x1="10" y1="-86" x2="10" y2="86"/>
+    <!-- right half darker inset suggestion -->
+    <path class="dark" d="M10,-86 L84,-86 A86,86 0 0 1 84,86 L10,86 Z" opacity="0.22"/>
+    <!-- circuit trace motif (original) -->
+    <path class="trace" d="M-120,0 L-60,0 L-30,-34 L30,-34"/>
+    <circle cx="38" cy="-34" r="8" fill="#f2ede6"/>
+    <path class="trace" d="M-60,0 L-30,34 L50,34 L78,0"/>
+    <circle cx="86" cy="0" r="8" fill="#f2ede6"/>
+    <circle cx="-128" cy="0" r="8" fill="#f2ede6"/>
+  </g>
+  <!-- wordmark -->
+  <text x="256" y="430" text-anchor="middle" font-family="Arial Black, Helvetica, sans-serif" font-weight="900" font-size="72" letter-spacing="8" fill="#f2ede6">PILL<tspan fill="#d82020">OS</tspan></text>
+</svg>

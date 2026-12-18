@@ -77,7 +77,6 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/site.css">
-  <link rel="stylesheet" href="assets/pillos-ascii3d.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -228,21 +227,9 @@
         <!-- Flagship: PillOS -->
         <article class="project-flagship reveal" id="pillos">
           <div class="project-flagship-media">
-            <div class="ascii3d-wrap" id="ascii3dWrap" style="margin-bottom:18px">
-              <div class="ascii3d-top">
-                <span class="ascii3d-label">PILL_OS // 3D_ASCII_CAPSULE</span>
-                <span class="ascii3d-status" id="ascii3dStatus">LIVE</span>
-              </div>
-              <div class="ascii3d-screen" id="ascii3dScreen">
-                <pre id="ascii3d" class="ascii3d" aria-label="Interactive 3D ASCII PillOS capsule logo" role="img"></pre>
-              </div>
-              <div class="ascii3d-controls">
-                <button class="ascii-btn" id="ascii3dPause" type="button" aria-pressed="false">PAUSE</button>
-                <button class="ascii-btn" id="ascii3dReset" type="button">RESET</button>
-                <span class="ascii3d-hint">drag to rotate</span>
-              </div>
-              <p class="ascii-caption">3D capsule rendered as ASCII characters. Original PillOS mark.</p>
-            </div>
+            <a class="pillos-logo-link" href="https://fairooz-rubayet.github.io/PillOS/" aria-label="Open PillOS website" style="display:block;margin-bottom:18px;text-decoration:none;">
+              <img src="assets/pillos-logo.svg" alt="PillOS logo" style="width:min(100%,420px);height:auto;display:block;margin:0 auto;" loading="lazy">
+            </a>
             <div class="terminal-lab" id="pillos-terminal">
               <div class="terminal-lab-bar">
                 <div class="terminal-lab-dots" aria-hidden="true"><span></span><span></span><span></span></div>
@@ -313,6 +300,7 @@
                 <span>C11</span><span>Bare-metal</span><span>ARM Cortex-M</span><span>AVR</span><span>Kernel</span>
               </div>
               <div class="project-links">
+                <a href="https://fairooz-rubayet.github.io/PillOS/" class="text-link" style="color:#d82020;font-weight:600;">Explore PillOS &rarr;</a>
                 <a href="https://github.com/fairooz-rubayet/PillOS" target="_blank" rel="noopener noreferrer" class="text-link">Main repo</a>
                 <a href="https://github.com/fairooz-rubayet?tab=repositories&q=PillOS" target="_blank" rel="noopener noreferrer" class="text-link">All ports</a>
                 <a href="https://github.com/fairooz-rubayet/PillOS-Hub" target="_blank" rel="noopener noreferrer" class="text-link">PillOS Hub</a>
@@ -751,6 +739,5 @@
   </footer>
 
   <script src="assets/js/site.js"></script>
-  <script src="assets/pillos-ascii3d.js"></script>
 </body>
 </html>
