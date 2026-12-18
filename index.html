@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>A J M Fairooz Rubayet — Embedded Systems Engineer | PillOS (STM32 Blue Pill OS)</title>
-  <meta name="description" content="Portfolio of A J M Fairooz Rubayet (Vilnius), embedded systems & firmware engineer. Creator of PillOS — a tiny preemptive OS for the STM32 Blue Pill (STM32F103C8T6) — plus custom KiCad PCBs.">
+  <meta name="description" content="Portfolio of A J M Fairooz Rubayet (Vilnius), embedded systems & firmware engineer. Creator of PillOS — a tiny bare-metal OS family for microcontrollers (STM32F103C8T6) — plus custom KiCad PCBs.">
   <meta name="keywords" content="A J M Fairooz Rubayet, Fairooz Rubayet, PillOS, STM32 Blue Pill OS, STM32F103C8T6, bare metal firmware, embedded systems engineer, custom PCB design, Vilnius">
   <meta name="author" content="A J M Fairooz Rubayet">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
@@ -13,7 +13,7 @@
   <link rel="canonical" href="https://fairooz-rubayet.github.io/">
   <meta property="og:site_name" content="A J M Fairooz Rubayet">
   <meta property="og:title" content="A J M Fairooz Rubayet — Embedded Systems Engineer | PillOS">
-  <meta property="og:description" content="Creator of PillOS, a tiny preemptive OS for the STM32 Blue Pill. Bare-metal firmware, small operating systems and custom PCBs — built in Vilnius.">
+  <meta property="og:description" content="Creator of PillOS, a tiny bare-metal OS family for microcontrollers. Bare-metal firmware, small operating systems and custom PCBs — built in Vilnius.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://fairooz-rubayet.github.io/">
   <meta property="og:image" content="https://fairooz-rubayet.github.io/assets/img/og-image.png">
@@ -23,7 +23,7 @@
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="A J M Fairooz Rubayet — Embedded Systems Engineer | PillOS">
-  <meta name="twitter:description" content="Creator of PillOS: tiny preemptive OS for STM32 Blue Pill (STM32F103C8T6). Bare-metal firmware, kernels and custom PCBs.">
+  <meta name="twitter:description" content="Creator of PillOS: tiny bare-metal OS family for microcontrollers (STM32F103C8T6). Bare-metal firmware, kernels and custom PCBs.">
   <meta name="twitter:image" content="https://fairooz-rubayet.github.io/assets/img/og-image.png">
   <meta name="twitter:image:alt" content="PillOS by A J M Fairooz Rubayet — STM32 Blue Pill operating system">
   <script type="application/ld+json">
@@ -77,6 +77,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/site.css">
+  <link rel="stylesheet" href="assets/pillos-ascii3d.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -227,6 +228,21 @@
         <!-- Flagship: PillOS -->
         <article class="project-flagship reveal" id="pillos">
           <div class="project-flagship-media">
+            <div class="ascii3d-wrap" id="ascii3dWrap" style="margin-bottom:18px">
+              <div class="ascii3d-top">
+                <span class="ascii3d-label">PILL_OS // 3D_ASCII_CAPSULE</span>
+                <span class="ascii3d-status" id="ascii3dStatus">LIVE</span>
+              </div>
+              <div class="ascii3d-screen" id="ascii3dScreen">
+                <pre id="ascii3d" class="ascii3d" aria-label="Interactive 3D ASCII PillOS capsule logo" role="img"></pre>
+              </div>
+              <div class="ascii3d-controls">
+                <button class="ascii-btn" id="ascii3dPause" type="button" aria-pressed="false">PAUSE</button>
+                <button class="ascii-btn" id="ascii3dReset" type="button">RESET</button>
+                <span class="ascii3d-hint">drag to rotate</span>
+              </div>
+              <p class="ascii-caption">3D capsule rendered as ASCII characters. Original PillOS mark.</p>
+            </div>
             <div class="terminal-lab" id="pillos-terminal">
               <div class="terminal-lab-bar">
                 <div class="terminal-lab-dots" aria-hidden="true"><span></span><span></span><span></span></div>
@@ -735,5 +751,6 @@
   </footer>
 
   <script src="assets/js/site.js"></script>
+  <script src="assets/pillos-ascii3d.js"></script>
 </body>
 </html>
