@@ -140,6 +140,7 @@
       ["info",    "chip, clocks, build info"],
       ["led",     "led on|off|toggle|blink [ms]"],
       ["mem",     "RAM and stack pool usage"],
+      ["monitor", "monitor [--stats]  uptime/tasks/stack stats"],
       ["oled",    "oled on|off  (SSD1306 dashboard)"],
       ["reboot",  "reboot the board"],
       ["tasks",   "list tasks and stack usage"],
@@ -226,6 +227,40 @@
     plain("free approx (minus heap/stack guard)     : 5740 bytes");
   }
 
+  function cmdMonitor(args) {
+    if (args.length >= 2) {
+      var opt = args[1].toLowerCase();
+      if (opt === "--stats") {
+        // detailed one-shot snapshot (default view)
+      } else if (opt === "--help" || opt === "-h") {
+        plain("usage: monitor [--stats]");
+        plain("  monitor --stats  uptime, tasks, states, stack pool, LED");
+        return;
+      } else {
+        plain("monitor: unknown option '" + args[1] + "'");
+        plain("usage: monitor [--stats]");
+        return;
+      }
+    }
+    var ready = 0, running = 0, blocked = 0;
+    var stackUsed = 0, stackTotal = 0;
+    for (var i = 0; i < tasks.length; i++) {
+      if (tasks[i].state === "READY") ready++;
+      else if (tasks[i].state === "RUNNING") running++;
+      else if (tasks[i].state === "BLOCKED") blocked++;
+      stackUsed += tasks[i].used;
+      stackTotal += tasks[i].total;
+    }
+    var ms = tickMs();
+    plain("monitor --stats");
+    plain("  uptime : " + uptimeSec() + " s (" + ms + " ms, " + ms + " ticks)");
+    plain("  tick   : 1000 Hz, slice 10 ms");
+    plain("  tasks  : " + tasks.length + " created, current #0 (shell)");
+    plain("  states : ready " + ready + ", running " + running + ", blocked " + blocked);
+    plain("  stack  : pool " + stackUsed + " / " + stackTotal + " words used");
+    plain("  led    : " + ledMode + ", blink " + ledBlinkMs + " ms");
+  }
+
   function cmdEcho(args) {
     plain(args.slice(1).join(" "));
   }
@@ -297,6 +332,7 @@
       case "led": cmdLed(args); break;
       case "uptime": cmdUptime(); break;
       case "mem": cmdMem(); break;
+      case "monitor": cmdMonitor(args); break;
       case "echo": cmdEcho(args); break;
       case "calc": cmdCalc(args); break;
       case "clear": output.innerHTML = ""; break;
@@ -330,7 +366,7 @@
       // simple completion for first word
       var v = input.value;
       if (v.indexOf(" ") !== -1) return;
-      var cmds = ["about","calc","clear","echo","help","info","led","mem","oled","reboot","tasks","uptime","version"];
+      var cmds = ["about","calc","clear","echo","help","info","led","mem","monitor","oled","reboot","tasks","uptime","version"];
       var matches = cmds.filter(function(c){ return c.indexOf(v) === 0; });
       if (matches.length === 1) input.value = matches[0] + " ";
     } else if (e.key === "l" && e.ctrlKey) {
