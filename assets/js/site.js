@@ -1,4 +1,4 @@
-/* Portfolio interactions — minimal, no dependencies */
+/* Portfolio interactions, minimal, no dependencies */
 (function () {
   "use strict";
 
